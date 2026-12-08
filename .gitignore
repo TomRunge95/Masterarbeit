@@ -1,2 +1,8 @@
 .Rhistory
+.Rapp.history
+.RData
 .RDATA
+.Ruserdata
+.Rproj.user/
+.Renviron
+.DS_Store
