@@ -39,6 +39,14 @@ Relative Dateipfade beziehen sich auf das Arbeitsverzeichnis des jeweiligen Skri
 
 Das Repository dokumentiert einen Forschungsstand. Es enthält aufbereitete Daten und Modelle, aber keinen vollständigen automatisierten Ablauf von den Originaldokumenten bis zu allen Ergebnissen. Paketversionen sind bislang nicht festgeschrieben; einige Skripte setzen zuvor erzeugte R-Objekte voraus.
 
-Der Tabellenexport `Stargazer_Reg_Tabs.R` enthält noch Verweise auf einen früheren Ordnernamen. Ein vollständiger Durchlauf in einer frischen R-Session ist deshalb noch nicht gewährleistet. Es sind keine automatisierten Tests enthalten.
+Der Tabellenexport `Stargazer_Reg_Tabs.R` lädt die Regressionen aus `Skripte/Analysen/`. Er ist aus dem Arbeitsverzeichnis `Skripte/Visualisierung/` auszuführen. Ein vollständiger Durchlauf aller Textanalysen in einer frischen R-Session ist noch nicht gewährleistet.
+
+## Test des Tabellenworkflows
+
+Der Test benötigt `MASS`, `DescTools`, `dplyr` und `stargazer`. Er berechnet die Regressionen anhand der vorhandenen Tabellen und erzeugt sechs LaTeX-Tabellen in einem temporären Verzeichnis:
+
+```bash
+Rscript tests/test_regression_tables.R
+```
 
 Die Dateien unter `Daten/` bleiben als Eingaben für die vorhandenen Analysen erhalten.

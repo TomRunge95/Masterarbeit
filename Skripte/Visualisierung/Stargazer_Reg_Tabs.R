@@ -1,5 +1,5 @@
-source("../Datenbearbeitung/reg_model_links.R")
-source("../Datenbearbeitung/reg_model_rechts.R")
+source("../Analysen/reg_model_links.R")
+source("../Analysen/reg_model_rechts.R")
 library(stargazer)
 
 

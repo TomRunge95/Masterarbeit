@@ -1,19 +1,6 @@
 library(MASS)  # Für glm.nb
-library(pscl)  # Für Pseudo-R²options(scipen = 999)  # Verhindert wissenschaftliche Notation
 library(DescTools)
-library(quanteda)
-library(spacyr)
-library(tidyverse)
-library(data.table)
-library(ggplot2)
-library(Cairo)
-library(quanteda.textstats)
-library(cowplot)
-library(officer)
 library(dplyr)
-library(stringr)
-library(purrr)
-library(patchwork)
 
 load("../../Daten/df_rechts.RDATA")
 

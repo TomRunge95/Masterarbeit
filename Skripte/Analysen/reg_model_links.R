@@ -1,6 +1,6 @@
 library(MASS)  # Für glm.nb
-library(pscl)  # Für Pseudo-R²options(scipen = 999)  # Verhindert wissenschaftliche Notation
 library(DescTools)
+library(dplyr)
 
 load("../../Daten/df_links.RDATA")
 
